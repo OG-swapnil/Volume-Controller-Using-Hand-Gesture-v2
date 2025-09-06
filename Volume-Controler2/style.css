@@ -1,0 +1,33 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: #161616;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    color: #f5f5f5;
+}
+#audio{
+    display: block;
+    margin: 30px auto 0 auto;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border-radius: 10px;
+}
+#dropzone {
+    width: auto;
+    height: 150px;
+    background: #393939;
+    border: 2px dashed #999;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 150px;
+    color: #fcfafa;
+    margin: 50px auto;
+    font-size: 16px;
+}
+#dropzone p{
+    color: #ebe7e7;
+    line-height: 1.2;
+}

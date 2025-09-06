@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl"></script>
+</head>
+<body>
+    <h1>Control Your Sound with gestures</h1>
+    <div id="dropzone">
+        <img src="cloud-computing.png" alt="Upload Icon" style="width:60px; margin-bottom:10px;">
+        <p>Drag And Drop File Here</p>
+    </div>
+    <audio id="audio" controls ></audio>
+    <input type="file" id="fileInput" hidden/>
+    <video id="webcam" autoplay playsinline width="640" height="480" style="border:1px solid #ccc;visibility:hidden;position:absolute"></video>
+    <canvas id="output_canvas" width="640" height="480"></canvas>
+    <script src="script.js" defer></script>
+</body>
+</html>
